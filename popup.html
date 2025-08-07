@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <style>
+      body {
+        width: 250px;
+        padding: 15px;
+        font-family: Arial, sans-serif;
+      }
+      button {
+        background: #0060df;
+        color: white;
+        border: none;
+        padding: 8px 16px;
+        border-radius: 4px;
+        cursor: pointer;
+        width: 100%;
+        margin-bottom: 15px;
+      }
+      button:hover {
+        background: #003eaa;
+      }
+      .shortcut-info {
+        font-size: 13px;
+        color: #555;
+      }
+    </style>
+  </head>
+  <body>
+    <button id="unloadButton">Unload Tabs Now</button>
+    <div class="shortcut-info">
+      Default shortcut:
+      <pre>Ctrl+Shift+U</pre>
+      <br />
+      (Can be changed in about:addons)
+    </div>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
