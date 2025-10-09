@@ -1,4 +1,8 @@
-# A simple Tab Unloader extension for Firefox
+# Silent Tabs
+
+## A simple Tab Unloader extension for Firefox
+
+### [Mozilla Addons Link](https://addons.mozilla.org/en-US/firefox/addon/silent-tabs/)
 
 ### It lets you unload all tabs to save RAM and resources in general
 
